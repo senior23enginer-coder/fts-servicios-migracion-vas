@@ -19,4 +19,18 @@ Iniciar el cliente de migracion vas:<br>
 ejecutar y editar <br>
 -migration_testing.bat<br>
 
+## Ficha del proyecto
 
+Paquete de herramientas y scripts ETL para migrar servicios VAS.
+
+### Contenido
+
+- [bin](./bin).
+
+### Uso
+
+Revisa los archivos de entrada y las dependencias de cada carpeta antes de ejecutar el contenido.
+
+### Origen
+
+- [Repositorio de origen](https://github.com/mac2394q/fts-servicios-migracion-vas)
